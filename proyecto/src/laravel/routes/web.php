@@ -1,10 +1,42 @@
 <?php
-
+use App\Models\Note;
+use App\Models\Employee;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
-    return view('welcome');
+Route::view('/', 'home')->name('home');
+Route::view('/about', 'landing.about')->name('about');
+Route::view('/services', 'services')->name('services');
+Route::view('/contact', 'contact')->name('contact');
+Route::get('/crear-nota', function () {
+    $note = new Note();
+    $note->title = 'Mi primera nota';
+    $note->description = 'Descripción de la nota';
+    $note->done = false;
+    $note->save();
+
+    return 'Nota creada';
 });
 
-Route::view('/', 'landing.index')-> name('index');
-Route::view('/about', 'landing.about')-> name('about');
+Route::get('/eliminar-nota', function () {
+    $note = Note::latest()->first();
+
+    if ($note) {
+        $note->delete();
+        return 'Nota eliminada';
+    }
+
+    return 'No hay notas para eliminar';
+});
+Route::get('/crear-empleado', function () {
+
+    Employee::create([
+        'emp_id' => 3,
+        'emp_firstname' => 'Juan',
+        'emp_lastname' => 'Pérez',
+        'emp_birth_date' => '1995-05-10',
+        'emp_hire_date' => '2024-01-15',
+        'salary' => 25000.50
+    ]);
+
+    return 'Empleado creado correctamente';
+});

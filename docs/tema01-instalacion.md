@@ -98,17 +98,17 @@ SESSION_DRIVER=file
 <!-- Captura(s) de la aplicación funcionando al terminar el tema. -->
 
 Vista "about.blade.php"
-![Descripción de la captura](img/temaXX/01-descripcion.png)
+![Descripción de la captura](img/tema01/Captura_del_about.png)
 
 Visya "home.balde.php"
-![Descripción de la captura](img/temaXX/01-descripcion.png)
+![Descripción de la captura](img/tema01/Captura_del_home.png)
 Visya "contact.balde.php"
-![Descripción de la captura](img/temaXX/01-descripcion.png)
+![Descripción de la captura](img/tema01/Captura_del_contact.png)
 
 ---
 
 ## 6. 💭 Conclusiones
 
-- **Qué he aprendido:** ...
-- **Qué me ha costado más:** ...
-- **Qué haría diferente / dudas pendientes:** ...
+- **Qué he aprendido:** He aprendido un poco más de informatica
+- **Qué me ha costado más:** todo
+- **Qué haría diferente / dudas pendientes:** Nada
