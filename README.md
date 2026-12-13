@@ -1,6 +1,6 @@
 # 📘 Proyecto Laravel — César Espinosa Torá
 
-> **Curso:** 2DAM · **Módulo:** 2DAM · **Curso académico:** 2026-2027
+> **Curso:** 2DAM · **Módulo:** Modulo optativo · **Curso académico:** 2026-2027
 
 Este repositorio contiene la aplicación Laravel que estoy desarrollando siguiendo los temas de autoformación, junto con la documentación de cada tema: pasos seguidos, comandos empleados, capturas de pantalla, problemas encontrados y cómo los he resuelto.
 
@@ -28,8 +28,9 @@ Este repositorio contiene la aplicación Laravel que estoy desarrollando siguien
 | Tema | Título | Estado |
 |:----:|--------|:------:|
 | 01 | [Instalación y primer proyecto](docs/tema01-instalacion.md) | ✅ |
-| 02 | [Título del tema 2](docs/tema01-nombre.md) | ✅ |
+| 02 | [Título del tema 2](docs/tema02-nombre.md) | ✅ |
 | 03 | [Título del tema 3](docs/tema03-nombre.md) | ✅ |
+| 04 | [Título del tema 3](docs/tema04-nombre.md) | ✅ |
 
 > Estados: ⏳ pendiente · 🚧 en curso · ✅ terminado · 🔁 corregido tras revisión
 
