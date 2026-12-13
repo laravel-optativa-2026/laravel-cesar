@@ -2,6 +2,8 @@
 use App\Models\Note;
 use App\Models\Employee;
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\StudentController;
+
 
 Route::view('/', 'home')->name('home');
 Route::view('/about', 'landing.about')->name('about');
@@ -27,6 +29,14 @@ Route::get('/eliminar-nota', function () {
 
     return 'No hay notas para eliminar';
 });
+
+Route::prefix('students')->group(function () {
+    Route::get('/by-id', [StudentController::class, 'byId'])->name('students.by-id');
+    Route::get('/by-lastname', [StudentController::class, 'byLastName'])->name('students.by-lastname');
+    Route::get('/filter-letter', [StudentController::class, 'startsWith'])->name('students.filter-letter');
+    Route::get('/filter-lastnames', [StudentController::class, 'inLastNames'])->name('students.filter-lastnames');
+});
+
 Route::get('/crear-empleado', function () {
 
     Employee::create([
@@ -40,3 +50,18 @@ Route::get('/crear-empleado', function () {
 
     return 'Empleado creado correctamente';
 });
+/* Esto a sido una confusión porque no se leer
+Route::get('/students/by/id', function () {
+
+$student = Employee::create([
+'stu_id'         => 9,
+'stu_firsname'  => 'Elena',
+'stu_lastname'   => 'Moreno',
+'stu_bith_date' => '2004-02-11',
+'stu_enrollment_date'  => '2022-09-15',
+'avaregate'         => 7.80,
+]);
+});
+
+ return 'Estudiante creados correctamente ' ;
+ */
